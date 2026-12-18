@@ -21,9 +21,9 @@ jobs:
         run: |
           rm -rf platforms
           cordova platform add android
-      - name: Build release APK
+      - name: Build installable APK
         run: |
-          cordova build android --release
+          cordova build android --debug
           find platforms/android -name '*.apk' -type f -print
       - uses: actions/upload-artifact@v4
         with:
